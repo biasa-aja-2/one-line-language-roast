@@ -8,15 +8,12 @@ import os
 import sys
 
 LINE = "TypeScript is JavaScript after therapy: same issues, now it can name them."
-# The joke lands on the last words: "now it can name them" — TypeScript
-# is JavaScript that went to therapy, came back with the exact same
-# problems, but can now label every one of them with a type. The setup
-# names the language twice over (TypeScript IS JavaScript, so the roast
-# commits to its target from the first word), the twist is the therapy
-# framing — self-improvement that changed the vocabulary, not the
-# behaviour — and the punch is true to the language: TypeScript's whole
-# job is naming things JavaScript leaves unnamed. One sentence, no
-# padding, 74 characters, well inside the 160-char gate.
+# Why the joke lands: the punchline "now it can name them" is literal —
+# TypeScript's whole job is naming what JavaScript leaves unnamed. The
+# therapy framing promises self-improvement, then delivers the opposite:
+# same issues, only the vocabulary changed. One sentence, 74 chars,
+# inside the 160-char gate, and the roast commits to its target from the
+# first word (TypeScript IS JavaScript).
 
 MAX_CHARS = 160
 
@@ -57,7 +54,8 @@ def main():
         print("verification failed: unexpected surrounding whitespace", file=sys.stderr)
         return 1
 
-    print("wrote %s (%d chars)" % (path, len(text)))
+    # Report the gate explicitly: length and the allowed 1-160 range.
+    print("wrote %s (%d chars, within 1-%d char gate)" % (path, len(text), MAX_CHARS))
     return 0
 
 
